@@ -5,8 +5,8 @@
 @layer base {
     :root {
         --radius: 0.625rem;
-        --background: 1 0 0;
-        --foreground: 0.145 0 0;
+        --background: 0.16 0.02 150;
+        --foreground: 0.84 0.12 152;
         --card: 1 0 0;
         --card-foreground: 0.145 0 0;
         --popover: 1 0 0;
@@ -80,4 +80,14 @@
     body {
         @apply bg-background text-foreground;
     }
+}
+.font-cursive {
+  font-family: 'Silkscreen', monospace !important;
+  letter-spacing: -0.02em;
+}
+
+.font-rounded {
+  font-family: 'VT323', monospace !important;
+  font-size: 1.35rem;
+  line-height: 1.45;
 }
