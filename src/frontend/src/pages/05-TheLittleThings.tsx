@@ -7,18 +7,18 @@ export default function TheLittleThings() {
       <PageFadeIn className="max-w-3xl mx-auto">
         <div className="text-center mb-12 relative inline-block w-full">
           <h1 className="font-cursive text-4xl sm:text-5xl md:text-6xl text-romantic-lavender relative inline-block">
-            The Little Things 💫
+            Hal-hal kecil yang bikin betah 
             <HeartAccents count={8} />
           </h1>
         </div>
         
         <div className="space-y-6 font-rounded text-lg text-romantic-lavender/90 leading-relaxed">
           <p>
-            Your smile lights up everything 🌟 Your voice is mesmerizing 💕 The way you care and notice details 💖 Your laugh is pure joy ✨ These little things are everything to me 🌸
+            Bukan momen gede yang paling nempel. Justru hal receh—cara kamu, ngomelnya kamu, cerita jomok kamu, dan tetap hadir pas hari lagi sedihnya.
           </p>
           
           <p className="text-romantic-peach font-medium text-xl">
-            Every little thing about you is a reason to love you more 💫💕
+            Dari situ aku sadar, nyamannya bukan kebetulan 💕
           </p>
         </div>
       </PageFadeIn>
