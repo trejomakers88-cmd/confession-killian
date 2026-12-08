@@ -49,21 +49,11 @@ export default {
                     DEFAULT: 'oklch(var(--card))',
                     foreground: 'oklch(var(--card-foreground))'
                 },
-                'romantic-pink': {
-                    DEFAULT: 'oklch(var(--romantic-pink) / <alpha-value>)',
-                },
-                'romantic-lavender': {
-                    DEFAULT: 'oklch(var(--romantic-lavender) / <alpha-value>)',
-                },
-                'romantic-peach': {
-                    DEFAULT: 'oklch(var(--romantic-peach) / <alpha-value>)',
-                },
-                'romantic-blue': {
-                    DEFAULT: 'oklch(var(--romantic-blue) / <alpha-value>)',
-                },
-                'romantic-white': {
-                    DEFAULT: 'oklch(var(--romantic-white) / <alpha-value>)',
-                },
+                'romantic-pink': '#111A14',
+'romantic-lavender': '#6EE7A0',
+'romantic-peach': '#22C55E',
+'romantic-blue': '#163022',
+'romantic-white': '#0B0F0C',
             },
             fontFamily: {
                 cursive: ['Dancing Script', 'cursive'],
@@ -78,7 +68,7 @@ export default {
             },
             boxShadow: {
                 xs: '0 1px 2px 0 rgba(0,0,0,0.05)',
-                'romantic-glow': '0 4px 20px rgba(255, 182, 193, 0.3), 0 0 40px rgba(230, 190, 255, 0.2)',
+                'romantic-glow': '0 4px 20px rgba(34, 197, 94, 0.25), 0 0 40px rgba(110, 231, 160, 0.14)',
             },
             keyframes: {
                 'accordion-down': {
