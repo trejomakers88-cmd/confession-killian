@@ -81,13 +81,14 @@
         @apply bg-background text-foreground;
     }
 }
-.font-cursive {
-  font-family: 'Silkscreen', monospace !important;
-  letter-spacing: -0.02em;
-}
-
-.font-rounded {
-  font-family: 'VT323', monospace !important;
-  font-size: 1.35rem;
-  line-height: 1.45;
+html,
+body,
+#root,
+main,
+header,
+footer,
+section,
+[class*="bg-gradient-"] {
+  background: #000000 !important;
+  background-image: none !important;
 }
