@@ -48,20 +48,6 @@ export default function FinalPage() {
                   GAK MAU! HMPH (｡•̀ ⤙ •́ ｡ꐦ) !!!
                 </RomanticButton>
               </div>
-
-              {/* Clickable "No" button that disappears after one click */}
-              {!noHidden && (
-                <div className="flex justify-center">
-                  <RomanticButton
-                    size="lg"
-                    variant="outline"
-                    onClick={() => setNoHidden(true)}
-                    className="text-2xl px-12 py-8 min-w-[200px]"
-                  >
-                    GAK MAU! HMPH (｡•̀ ⤙ •́ ｡ꐦ) !!!
-                  </RomanticButton>
-                </div>
-              )}
             </>
           )}
           
