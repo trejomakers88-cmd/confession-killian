@@ -26,7 +26,7 @@ export default function FinalPage() {
                 </h1>
                 
                 <p className="font-rounded text-xl text-romantic-lavender/90 leading-relaxed max-w-2xl mx-auto mb-12">
-                  I've shared my heart across these pages 💕 Now I'm asking you the most important question ✨
+                  Tau gak aku buat ini sendiri loh, yang tadinya mau aku simpan buat akhir tahun hehehe. ini aku maksa! terinma aku!𓍢ִ໋❀˚⋆
                 </p>
               </div>
               
@@ -36,7 +36,7 @@ export default function FinalPage() {
                   onClick={() => setResponse('yes')}
                   className="text-2xl px-12 py-8 min-w-[200px]"
                 >
-                  Yes 💖
+                  MAU BANGET (つ｡˃ ᵕ ˂)つ ⸝♡
                 </RomanticButton>
                 
                 <RomanticButton
@@ -45,7 +45,7 @@ export default function FinalPage() {
                   onClick={() => setResponse('thinking')}
                   className="text-2xl px-12 py-8 min-w-[200px]"
                 >
-                  Let Me Think 😊
+                  GAK MAU! HMPH (｡•̀ ⤙ •́ ｡ꐦ) !!!
                 </RomanticButton>
               </div>
 
@@ -58,7 +58,7 @@ export default function FinalPage() {
                     onClick={() => setNoHidden(true)}
                     className="text-2xl px-12 py-8 min-w-[200px]"
                   >
-                    No
+                    GAK MAU! HMPH (｡•̀ ⤙ •́ ｡ꐦ) !!!
                   </RomanticButton>
                 </div>
               )}
@@ -72,19 +72,19 @@ export default function FinalPage() {
               </div>
               
               <h2 className="font-cursive text-5xl sm:text-6xl md:text-7xl text-romantic-peach mb-8">
-                You said YES! 💖✨
+                Asekkk mau nih cie ¬‿¬
               </h2>
               
               <p className="font-rounded text-2xl text-romantic-lavender/90 leading-relaxed max-w-2xl mx-auto mb-8">
-                You've made me the happiest person! 🌟 My heart is overflowing with joy 💕 Thank you for giving us a chance ✨
+                 Jangan lupa Screenshot ini terus kirim ke aku—biar ada bukti hitam di atas pink 🩷
               </p>
               
               <div className="bg-romantic-white/80 rounded-3xl p-8 max-w-xl mx-auto border-2 border-romantic-peach/30 shadow-romantic-glow">
                 <p className="font-cursive text-3xl text-romantic-lavender mb-4">
-                  This is just the beginning 💕
+                  Kali ini beneran gak akan main-main lagi
                 </p>
                 <p className="font-rounded text-lg text-romantic-lavender/80">
-                  Our story starts now 🌸✨
+                  Yuk, kita jalanin barengan ya 💕
                 </p>
               </div>
             </div>
@@ -97,16 +97,16 @@ export default function FinalPage() {
               </div>
               
               <h2 className="font-cursive text-4xl sm:text-5xl md:text-6xl text-romantic-lavender mb-8">
-                I'll wait patiently 💕
+                Halah, kepencet kan? (ㆆࡇㆆ")
               </h2>
               
               <p className="font-rounded text-xl text-romantic-lavender/90 leading-relaxed max-w-2xl mx-auto mb-8">
-                Take all the time you need 💫 These feelings are real and not going anywhere ✨ I respect whatever you decide 🌸
+                Kalau beneran belum mau ya nggak apa-apa, aku hargain. Tapi kalau cuma ngetes tombol, balik lagi sana (ㆆ_ㆆ)
               </p>
               
               <div className="bg-romantic-lavender/10 rounded-3xl p-8 max-w-xl mx-auto border-2 border-romantic-lavender/20">
                 <p className="font-rounded text-lg text-romantic-lavender/80">
-                  You deserve someone who sees your worth 💕 I hope I can be that person ✨
+                  GAK MAU ANJIR BALIK GAK?! ( •̀⤙•́ ) 
                 </p>
               </div>
               
@@ -116,7 +116,7 @@ export default function FinalPage() {
                 onClick={() => setResponse(null)}
                 className="mt-8"
               >
-                Go back
+                Balik anjir pilih yang bener!( •̀ - •́ )
               </RomanticButton>
             </div>
           )}
