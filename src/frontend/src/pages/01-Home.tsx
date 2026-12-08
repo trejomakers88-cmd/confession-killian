@@ -26,11 +26,11 @@ export default function HomePage() {
           </div>
           
           <h1 className="font-cursive text-5xl sm:text-6xl md:text-7xl text-romantic-lavender mb-6 drop-shadow-lg">
-            From My Heart to Yours 💌
+            From My Heart to my Killian 💌
           </h1>
           
           <p className="font-rounded text-lg sm:text-xl text-romantic-lavender/80 mb-8 leading-relaxed max-w-2xl mx-auto">
-            Every page holds a piece of my heart 💕 Written with pure sincerity ✨ Come journey with me through these feelings 🌸
+            Just a few pages of things I've been meaning to tell you. 💕
           </p>
           
           <RomanticButton
