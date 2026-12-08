@@ -11,7 +11,7 @@ export default function MyTrueConfession() {
         <div className="space-y-6 font-rounded text-lg text-romantic-lavender/90 leading-relaxed">
           <div className="bg-romantic-white/80 rounded-3xl p-8 space-y-6 border-2 border-romantic-peach/30 shadow-romantic-glow">
             <p className="text-2xl font-cursive text-romantic-peach text-center">
-              I fell for you because of your kindness 💕
+              Oke, kali ini aku serius.
             </p>
             
             <p className="text-2xl font-cursive text-romantic-peach text-center">
@@ -19,11 +19,11 @@ export default function MyTrueConfession() {
             </p>
             
             <p>
-              This is deep, genuine, all-consuming love ✨ I love your gentle spirit and genuine heart 🌸 I love who you are completely 💫
+              Dari pada kita bertumbuk terus tanpa kejelasan, gimana kalo kita jadian? hehe
             </p>
             
             <p className="text-2xl font-cursive text-romantic-lavender text-center">
-              I love you, completely and sincerely 🌟💕
+              STOP! sabar dulu bre, jawab dalem hati kamu dulu. Ayo kita lanjut dulu ke dua halaman terakhir.
             </p>
           </div>
         </div>
