@@ -10,11 +10,11 @@ export default function MyPromiseToYou() {
         
         <div className="space-y-6 font-rounded text-lg text-romantic-lavender/90 leading-relaxed">
           <p>
-            I promise respect, loyalty, and genuine care 💕 I'll cherish your heart like the precious gift it is ✨ I'll support your dreams and comfort you always 🌸 I'll never take your kindness for granted 💖
+            Aku nggak mau janji muluk-muluk kayak bakal mulus terus pasti ada nantinya bakal berantem atau permasalahan sepeleh. Yang realistis aja: kalau lagi salah paham, diomongin aja, tolong jangan pendam sendiri, aku juga bakal berusaha buat lebih terbuka lagi sama kamu dan bakal cerita kalau aku butuh. Kalau ada hal yg kurang nyaman sama aku tolong bilang juga sayang, aku juga akan bilang kalau ada hal ganjal.
           </p>
           
           <p className="text-romantic-peach font-medium text-xl">
-            These are commitments from the depths of my heart 🌟💫
+            Belajar dari yang kemarin, bukan ngulang pola yang sama.
           </p>
         </div>
       </PageFadeIn>
