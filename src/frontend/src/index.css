@@ -9,15 +9,15 @@
         --radius: 1.5rem;
         
         /* Romantic pastel color palette in OKLCH */
-        --romantic-pink: 0.95 0.05 10;
-        --romantic-lavender: 0.65 0.15 290;
-        --romantic-peach: 0.80 0.12 40;
-        --romantic-blue: 0.85 0.08 240;
-        --romantic-white: 0.98 0.01 180;
+        --romantic-pink: 0.14 0.02 150;
+--romantic-lavender: 0.84 0.14 152;
+--romantic-peach: 0.72 0.18 148;
+--romantic-blue: 0.22 0.04 150;
+--romantic-white: 0 0 0;
         
         /* Design system tokens */
-        --background: 0.98 0.01 180;
-        --foreground: 0.30 0.08 290;
+        --background: 0 0 0;
+--foreground: 0.84 0.14 152;
         --card: 0.98 0.01 180;
         --card-foreground: 0.30 0.08 290;
         --popover: 0.98 0.01 180;
@@ -278,4 +278,15 @@
     html {
         scroll-behavior: auto;
     }
+}
+html,
+body,
+#root,
+main,
+header,
+footer,
+section,
+[class*="bg-gradient-"]:not(button):not(a) {
+  background: #000000 !important;
+  background-image: none !important;
 }
