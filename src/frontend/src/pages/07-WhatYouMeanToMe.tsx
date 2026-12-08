@@ -10,11 +10,11 @@ export default function WhatYouMeanToMe() {
         
         <div className="space-y-6 font-rounded text-lg text-romantic-lavender/90 leading-relaxed">
           <p>
-            You feel like peace in chaos 💫 Like home—a sense of belonging 💕 You bring comfort and healing ✨ You inspire me to be better every day 🌸 You are my heart's choice 💖
+            Bukan berarti hidupku berhenti kalau nggak ada kamu. Cuma jujur aja, sempat beberapa hari gak ada kamu aku ngerasa sepi dan intgat yang udah kita jalanin dan keseuruan sebelumnya.
           </p>
           
           <p className="text-romantic-peach font-medium text-xl">
-            You mean everything to me 🌟💕
+            Makanya aku nggak mau blunder lagi kek pemerintah.
           </p>
         </div>
       </PageFadeIn>
